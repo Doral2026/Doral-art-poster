@@ -1,6 +1,8 @@
 ---
 name: doral-art-poster
 description: Automatically route any uploaded photo to the best-fit minimalist art poster style (or offer 3 curated choices) and generate posters or production-ready prompts across 22 curated styles in 5 categories (split-screen photo x illustration, Zine archival postcards, torn-paper/journal/fabric collages, full-bleed editorial illustration/printmaking, and vintage botanical plates, crayon doodles, and 35mm cinema stills). Use whenever the user uploads a photo asking to turn it into an art poster, asks which poster style fits their photo, or requests minimalist cityscape posters, Zine postcards, Riso prints, torn-paper collages, editorial illustrations, vintage specimen plates, crayon doodles, or 35mm cinema stills for Google Flow, Nano Banana, Midjourney, ChatGPT, Gemini, Doubao, or Jimeng.
+author: Doral
+source: https://github.com/Doral2026/doral-art-poster
 ---
 
 # doral-art-poster
