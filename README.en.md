@@ -14,7 +14,7 @@ English | [中文](./README.md)
 git clone https://github.com/Doral2026/Doral-art-poster.git
 ```
 
-Load `SKILL.md` and `references/prompts-catalog.md` into any Agent Skills-compatible client, then upload a photo and ask:
+Load `SKILL.md` and `references/prompts-catalog.md` into any Agent Skills-compatible client (**Trae CN, Qoder, WorkBuddy, Claude Code, Codex, Cursor**, etc.), then upload a photo and ask:
 
 - "Turn this cityscape photo into **Style #01 (Gouache Split Poster)**."
 - "Recommend the 3 best poster styles for this mountain photo."

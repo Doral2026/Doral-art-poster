@@ -14,7 +14,7 @@
 git clone https://github.com/Doral2026/Doral-art-poster.git
 ```
 
-将仓库中的 `SKILL.md` 与 `references/prompts-catalog.md` 导入支持 Agent Skills 规范的客户端（如 Gemini、Claude Code、Cursor 等），之后直接发图并说：
+将仓库中的 `SKILL.md` 与 `references/prompts-catalog.md` 导入支持 Agent Skills 规范的客户端（**Trae CN · Qoder · WorkBuddy · Claude Code · Codex · Cursor** 等任意支持 Skills 的 Agent 客户端均可使用），之后直接发图并说：
 
 - 「帮我把这张城市夜景做成 **#01 水粉双分区海报**」
 - 「给这张雪山照推荐 3 个最适合的极简海报风格」

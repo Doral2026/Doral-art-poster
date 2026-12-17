@@ -7,6 +7,8 @@ source: https://github.com/Doral2026/Doral-art-poster
 
 # Doral-art-poster
 
+> ⚙️ Client-agnostic: works in Trae CN / Qoder / WorkBuddy / Claude Code / Codex / Cursor — any client supporting the Agent Skills spec.
+
 Automatically match uploaded photos or creative ideas to the best-fit art poster style among 22 curated editorial styles, either by auto-routing directly or offering at most 3 tailored choices, then outputting copy-ready prompts or generating the artwork directly.
 
 ## When to Use
