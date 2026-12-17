@@ -1,4 +1,4 @@
-# Doral Art Poster (`doral-art-poster`)
+# Doral Art Poster (`Doral-art-poster`)
 
 English | [中文](./README.md)
 
@@ -6,12 +6,12 @@ English | [中文](./README.md)
 
 [Full 22-Style Prompt Catalog](./references/prompts-catalog.md) | [Skill Definition](./SKILL.md)
 
-**`doral-art-poster`** packages **22 curated art poster styles across 5 categories** into a reusable Agent Skill and visual showcase library, compatible with **Google Flow / Nano Banana, Gemini, ChatGPT, Midjourney, Claude, Doubao, and Jimeng**.
+**`Doral-art-poster`** packages **22 curated art poster styles across 5 categories** into a reusable Agent Skill and visual showcase library, compatible with **Google Flow / Nano Banana, Gemini, ChatGPT, Midjourney, Claude, Doubao, and Jimeng**.
 
 ## Installation & Usage
 
 ```bash
-git clone https://github.com/Doral2026/doral-art-poster.git
+git clone https://github.com/Doral2026/Doral-art-poster.git
 ```
 
 Load `SKILL.md` and `references/prompts-catalog.md` into any Agent Skills-compatible client, then upload a photo and ask:

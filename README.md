@@ -1,17 +1,17 @@
-# Doral Art Poster (`doral-art-poster`)
+# Doral Art Poster (`Doral-art-poster`)
 
 > 极简城市、风景与生活艺术海报 AI Skill 与 22 套提示词案例库
 
 中文 | [English](./README.en.md) | [完整 22 套提示词手册](./references/prompts-catalog.md) | [Skill 定义文件](./SKILL.md)
 
-**`doral-art-poster`** 收录了 **5 大类、共 22 套** 经过实测的艺术海报生成提示词与 Agent Skill 规范，覆盖上下双分区摄影插画、独立摄影 Zine 明信片、手撕纸/手帐/布艺拼贴、纯粹极简版画与水粉重绘，以及 19 世纪博物图鉴、蜡笔涂鸦与 35mm 电影剧照。可直接用于 **Google Flow / Nano Banana、Gemini、ChatGPT、Midjourney、Claude、豆包、即梦** 等主流平台。
+**`Doral-art-poster`** 收录了 **5 大类、共 22 套** 经过实测的艺术海报生成提示词与 Agent Skill 规范，覆盖上下双分区摄影插画、独立摄影 Zine 明信片、手撕纸/手帐/布艺拼贴、纯粹极简版画与水粉重绘，以及 19 世纪博物图鉴、蜡笔涂鸦与 35mm 电影剧照。可直接用于 **Google Flow / Nano Banana、Gemini、ChatGPT、Midjourney、Claude、豆包、即梦** 等主流平台。
 
 ## 快速安装与使用
 
 ### 作为 Agent Skill 使用
 
 ```bash
-git clone https://github.com/Doral2026/doral-art-poster.git
+git clone https://github.com/Doral2026/Doral-art-poster.git
 ```
 
 将仓库中的 `SKILL.md` 与 `references/prompts-catalog.md` 导入支持 Agent Skills 规范的客户端（如 Gemini、Claude Code、Cursor 等），之后直接发图并说：
@@ -115,7 +115,7 @@ git clone https://github.com/Doral2026/doral-art-poster.git
 ## 目录结构
 
 ```text
-doral-art-poster/
+Doral-art-poster/
 ├── SKILL.md                       # Agent Skill 主指令与 22 风格路由矩阵
 ├── references/
 │   └── prompts-catalog.md         # 22 套完整中文/英文提示词原稿
