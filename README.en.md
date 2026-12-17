@@ -1,8 +1,10 @@
 # Doral Art Poster (`doral-art-poster`)
 
+English | [中文](./README.md)
+
 > Minimalist City, Landscape & Lifestyle Art Poster Agent Skill and 22-Style Prompt Gallery
 
-[中文文档](./README.md) | [Full 22-Style Prompt Catalog](./references/prompts-catalog.md) | [Skill Definition](./SKILL.md)
+[Full 22-Style Prompt Catalog](./references/prompts-catalog.md) | [Skill Definition](./SKILL.md)
 
 **`doral-art-poster`** packages **22 curated art poster styles across 5 categories** into a reusable Agent Skill and visual showcase library, compatible with **Google Flow / Nano Banana, Gemini, ChatGPT, Midjourney, Claude, Doubao, and Jimeng**.
 

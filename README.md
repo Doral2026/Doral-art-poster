@@ -2,7 +2,7 @@
 
 > 极简城市、风景与生活艺术海报 AI Skill 与 22 套提示词案例库
 
-[English README](./README_EN.md) | [完整 22 套提示词手册](./references/prompts-catalog.md) | [Skill 定义文件](./SKILL.md)
+中文 | [English](./README.en.md) | [完整 22 套提示词手册](./references/prompts-catalog.md) | [Skill 定义文件](./SKILL.md)
 
 **`doral-art-poster`** 收录了 **5 大类、共 22 套** 经过实测的艺术海报生成提示词与 Agent Skill 规范，覆盖上下双分区摄影插画、独立摄影 Zine 明信片、手撕纸/手帐/布艺拼贴、纯粹极简版画与水粉重绘，以及 19 世纪博物图鉴、蜡笔涂鸦与 35mm 电影剧照。可直接用于 **Google Flow / Nano Banana、Gemini、ChatGPT、Midjourney、Claude、豆包、即梦** 等主流平台。
 
@@ -123,7 +123,7 @@ doral-art-poster/
 │   ├── originals/                 # 5 张实测参考原图
 │   └── posters/                   # 23 张统一风格实测成品图（完整覆盖 #01–#22 及 #07 双步）
 ├── README.md                      # 中文说明与完整图文画廊
-├── README_EN.md                   # English README
+├── README.en.md                   # English README
 └── LICENSE                        # MIT License
 ```
 
