@@ -85,5 +85,14 @@ Load `SKILL.md` and `references/prompts-catalog.md` into any Agent Skills-compat
 
 MIT License
 
+## About the Author
+
+**Doral (`多乐Doral`)** — builds practical AI agent workbenches, RAG knowledge bases, business ledgers and reusable Agent Skills for office teams and business owners.
+
+- GitHub: [https://github.com/Doral2026](https://github.com/Doral2026)
+- WeChat: `DORAL2026`
+
+---
+
 <!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
 <p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
