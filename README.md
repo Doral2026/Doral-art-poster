@@ -1,5 +1,7 @@
 # Doral Art Poster (`Doral-art-poster`)
 
+**22 tested art-poster prompt styles with smart style routing for your photos.**
+
 > 极简城市、风景与生活艺术海报 AI Skill 与 22 套提示词案例库
 
 中文 | [English](./README.en.md) | [完整 22 套提示词手册](./references/prompts-catalog.md) | [Skill 定义文件](./SKILL.md)
